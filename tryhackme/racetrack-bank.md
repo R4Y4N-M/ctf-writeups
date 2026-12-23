@@ -27,7 +27,6 @@ Suggested assessment toolkit:
 - Burp Suite — Web application security testing
 - Curl — HTTP request and response analysis
 - Python — Scripting and automation
-- CyberChef — Data encoding and decoding
 - Netcat — Network communication
 - SSH — Remote system access
 - LinPEAS — Linux privilege escalation enumeration
