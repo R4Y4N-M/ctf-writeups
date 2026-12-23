@@ -6,7 +6,7 @@
 |---|---|
 | Platform | TryHackMe |
 | Machine | Iron Corp |
-| Assessment | Black Box |
+| Type | Penetration Testing |
 | Status | Completed |
 | Completion Date | December 2026 |
 
@@ -14,68 +14,65 @@
 
 ## Objective
 
-The objective of this challenge was to enumerate the target environment, identify security weaknesses, obtain initial access, and achieve elevated privileges within an authorized penetration testing laboratory.
+The objective of this room was to identify security weaknesses within the target environment, obtain initial access, and investigate privilege escalation opportunities.
 
+---
+
+## Tools Used
+
+- Nmap — Network and service enumeration
+- Linux Terminal — Command-line operations
+- Burp suite
 ---
 
 ## Enumeration
 
-The assessment began with identifying the target's attack surface and investigating available network services.
+### Nmap
 
-The enumeration phase focused on identifying potential entry points, accessible resources, authentication mechanisms, and security misconfigurations.
+Initial network enumeration was performed to identify the target's attack surface.
 
-### Network Scanning
+Example command:
 
 ```bash
 nmap -sC -sV TARGET_IP
 ```
 
-Network enumeration provides information about exposed ports, running services, and service versions.
+The enumeration phase focused on identifying exposed services, potential entry points, and insecure configurations.
 
 ### Service Enumeration
 
-Further investigation of the identified services was conducted to determine potential security weaknesses and opportunities for initial access.
+Further investigation focused on available services, authentication mechanisms, and accessible resources that could contribute to identifying an attack path.
 
 ---
 
-## Initial Access
+## Attack Path
 
-Information gathered during enumeration was analyzed to identify a suitable entry point into the target environment.
+The assessment followed a structured penetration testing methodology:
 
-The initial access phase demonstrated the importance of understanding exposed services and their associated security configurations before attempting exploitation.
+1. Network reconnaissance and service discovery.
+2. Enumeration of accessible resources.
+3. Identification of potential security weaknesses.
+4. Initial access assessment.
+5. Local system enumeration.
+6. Privilege escalation assessment.
 
 ---
 
 ## Post-Exploitation
 
-Following initial access, further enumeration focused on understanding the target environment and identifying potential privilege escalation opportunities.
+Following initial access, further investigation focused on system permissions, accessible resources, user privileges, and potential privilege escalation vectors.
 
-Areas of interest included:
-
-- User accounts and permissions
-- System configurations
-- Accessible files and directories
-- Running services
-- Authentication mechanisms
-- Privilege boundaries
-
----
-
-## Privilege Escalation
-
-The privilege escalation phase focused on identifying weaknesses that could allow a lower-privileged account to obtain elevated access.
-
-This stage highlighted the importance of proper access control and the principle of least privilege.
+The assessment demonstrated the importance of investigating security configurations and understanding privilege boundaries.
 
 ---
 
 ## Lessons Learned
 
-- Thorough enumeration is essential for identifying potential attack paths.
-- Individual security weaknesses can contribute to a larger system compromise.
-- Understanding permissions is important during post-exploitation.
-- Systematic investigation is more effective than relying exclusively on automated tools.
-- Accurate documentation improves the quality of penetration testing assessments.
+- Thorough enumeration is essential before attempting exploitation.
+- Security misconfigurations can contribute to larger attack chains.
+- Authentication and access control mechanisms require careful investigation.
+- Privilege management is essential for preventing system compromise.
+- Maintaining structured documentation improves penetration testing efficiency.
 
 ---
 
@@ -84,6 +81,7 @@ This stage highlighted the importance of proper access control and the principle
 - Network reconnaissance
 - Service enumeration
 - Vulnerability assessment
+- Authentication analysis
 - Access control analysis
 - Post-exploitation enumeration
 - Privilege escalation methodology
@@ -93,8 +91,6 @@ This stage highlighted the importance of proper access control and the principle
 
 ## Personal Reflection
 
-Iron Corp helped me further develop my penetration testing methodology and reinforced the importance of maintaining a structured approach when investigating unfamiliar environments.
+Iron Corp challenged me to approach an unfamiliar environment systematically and connect information gathered throughout different stages of the assessment.
 
-Completing this challenge strengthened my ability to connect information gathered during different stages of an assessment and improved my understanding of how security misconfigurations can contribute to system compromise.
-
-This room represents another step toward developing the practical skills required for professional penetration testing.
+The room strengthened my analytical thinking, enumeration methodology, and ability to investigate potential security weaknesses. It also reinforced the importance of understanding how individual misconfigurations can contribute to a broader security compromise.
